@@ -1,0 +1,3274 @@
+[
+  {
+    "method": "official_fast_h3_vae_v2",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 8.756,
+    "setup_meta": {
+      "engine": "fast",
+      "weights": "fast_h3_vae_v2_24l.safetensors",
+      "layers": 24,
+      "dtype": "bf16"
+    },
+    "n_clips": 12,
+    "decode_mean_s": 1.61681,
+    "decode_med_s": 1.61712,
+    "max_peak_gib": 75.04,
+    "psnr_y_med": 99.0,
+    "psnr_y_min": 99.0,
+    "psnr_rgb_med": 99.0,
+    "ssim_y_med": 1.0,
+    "crop_lapvar_min": 1.0,
+    "crop_lapvar_med": 1.0,
+    "grad_ratio_min": 1.0,
+    "seam128_max": 1.0,
+    "seam256_max": 1.0,
+    "flicker_max": 1.0,
+    "chroma_p99_max": 0.0,
+    "worst_patch_rmse_max": 0.0,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 1.62286,
+        "decode_min_s": 1.61633,
+        "peak_gib": 75.04,
+        "sha256": "bf39d2b09e62984d62dc4cbbad55d1471be6f93696f7ef076b39fc39e287591a",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            0,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 1.6159,
+        "decode_min_s": 1.61047,
+        "peak_gib": 75.04,
+        "sha256": "90c32fbd2070bfcd4af2527d93aca7482aa19b5b482e1fb61d498d133e2a4bfd",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            96,
+            960
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 1.61816,
+        "decode_min_s": 1.61629,
+        "peak_gib": 75.04,
+        "sha256": "d5a8fcdffdeb22d868272efd1f9ef018c71902401dbadc3793343f0af97c9833",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 1.62697,
+        "decode_min_s": 1.61467,
+        "peak_gib": 75.04,
+        "sha256": "b48205135e14d3a994037e9a5fe984b84256af2f7ceface2b023df5d95092585",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1440
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 1.60932,
+        "decode_min_s": 1.59701,
+        "peak_gib": 75.04,
+        "sha256": "2808e5644246d8ed51978404d04938eeefab10ac01bd81aeedf7d7f5773e8d98",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 1.62252,
+        "decode_min_s": 1.60656,
+        "peak_gib": 75.04,
+        "sha256": "ded9418048f869ec537344a86e5b72f6f390d053a249eee69a353dd45fbd80ed",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            480,
+            1056
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.61756,
+        "decode_min_s": 1.59354,
+        "peak_gib": 75.04,
+        "sha256": "4e32a347721d1b060234bf31a8f0ecf1ab44e56f278084b67e36541be424951d",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            1440
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.61284,
+        "decode_min_s": 1.61268,
+        "peak_gib": 75.04,
+        "sha256": "47bb91a1ded91e5d48dfe8e39beef0a9df60087d70afddc4e039a85abdefe433",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            480,
+            960
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.61668,
+        "decode_min_s": 1.60355,
+        "peak_gib": 75.04,
+        "sha256": "a13df81d95471202f313b4f0e067ac6a8c4fd21a6e8c01af2a412810854b54a2",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            960,
+            672
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.60992,
+        "decode_min_s": 1.60622,
+        "peak_gib": 75.04,
+        "sha256": "5646612ad98406ffcf81095ff9c9523848f614eb14a9a100cc1bf5e193b58bb9",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            960,
+            2016
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.61899,
+        "decode_min_s": 1.58918,
+        "peak_gib": 75.04,
+        "sha256": "c878f7e3ff517fdfa70f1735e2e2bf0a381635bf793027daefa130e41cd3e4e0",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            1056,
+            1920
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.61006,
+        "decode_min_s": 1.60175,
+        "peak_gib": 75.04,
+        "sha256": "aa1a702caa2a71da28c0156eed122ea29690aa2cd329a6ecedf790a232a804fa",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 99.0,
+          "psnr_y_min": 99.0,
+          "psnr_rgb_mean": 99.0,
+          "ssim_y_mean": 1.0,
+          "crop_lapvar_ratio": 1.0,
+          "full_lapvar_ratio": 1.0,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0,
+          "window_seam128_ratio": 1.0,
+          "window_seam256_ratio": 1.0,
+          "flicker_ratio": 1.0,
+          "temporal_diff_rmse": 0.0,
+          "chroma_p99_delta": 0.0,
+          "max_abs_err": 0,
+          "worst_patch_rmse": 0.0,
+          "worst_frame": 0,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            864,
+            1344
+          ],
+          "worst_crop_yx": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "ref_fastvae7c_nvfp4",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 26.225,
+    "setup_meta": {
+      "engine": "FastVAE7CEngine",
+      "nvfp4_layers": "1..22",
+      "attn_dtype": "bf16"
+    },
+    "n_clips": 12,
+    "decode_mean_s": 1.05463,
+    "decode_med_s": 1.05543,
+    "max_peak_gib": 81.96,
+    "psnr_y_med": 43.463,
+    "psnr_y_min": 33.353,
+    "psnr_rgb_med": 42.095,
+    "ssim_y_med": 0.99162,
+    "crop_lapvar_min": 0.9743,
+    "crop_lapvar_med": 1.0307,
+    "grad_ratio_min": 0.9985,
+    "seam128_max": 1.1545,
+    "seam256_max": 1.1524,
+    "flicker_max": 1.0606,
+    "chroma_p99_max": 5.252,
+    "worst_patch_rmse_max": 10.636,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 1.06017,
+        "decode_min_s": 1.0506,
+        "peak_gib": 81.96,
+        "sha256": "72f2b8efdf4f69b595360321fc96e3d63cc4de89776ac8ec1a57a0768899b31c",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 46.051,
+          "psnr_y_min": 44.666,
+          "psnr_rgb_mean": 45.137,
+          "ssim_y_mean": 0.99594,
+          "crop_lapvar_ratio": 1.1068,
+          "full_lapvar_ratio": 1.0987,
+          "min_full_lapvar_ratio": 1.0637,
+          "grad_energy_ratio": 1.0518,
+          "window_seam128_ratio": 1.1236,
+          "window_seam256_ratio": 1.1072,
+          "flicker_ratio": 1.0009,
+          "temporal_diff_rmse": 1.1674,
+          "chroma_p99_delta": 1.539,
+          "max_abs_err": 27,
+          "worst_patch_rmse": 2.27,
+          "worst_frame": 73,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            672,
+            480
+          ],
+          "worst_crop_yx": [
+            864,
+            384
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 1.05908,
+        "decode_min_s": 1.04413,
+        "peak_gib": 81.96,
+        "sha256": "deddc8305962342d534a7559da1a6a9bfcc9a1471c42000fd9b786934fd7c4b9",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 34.93,
+          "psnr_y_min": 33.353,
+          "psnr_rgb_mean": 34.755,
+          "ssim_y_mean": 0.96791,
+          "crop_lapvar_ratio": 1.0732,
+          "full_lapvar_ratio": 1.0557,
+          "min_full_lapvar_ratio": 1.0289,
+          "grad_energy_ratio": 1.022,
+          "window_seam128_ratio": 1.0396,
+          "window_seam256_ratio": 1.046,
+          "flicker_ratio": 1.0032,
+          "temporal_diff_rmse": 6.1388,
+          "chroma_p99_delta": 3.786,
+          "max_abs_err": 131,
+          "worst_patch_rmse": 10.636,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 1.04508,
+        "decode_min_s": 1.04403,
+        "peak_gib": 81.96,
+        "sha256": "f8e82bfdcffbb3a69f11c7325ecdfd9560ccfd31306238b4f1ab5b7067f9a225",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 44.003,
+          "psnr_y_min": 43.286,
+          "psnr_rgb_mean": 41.626,
+          "ssim_y_mean": 0.99515,
+          "crop_lapvar_ratio": 1.0391,
+          "full_lapvar_ratio": 1.0189,
+          "min_full_lapvar_ratio": 1.0037,
+          "grad_energy_ratio": 1.0296,
+          "window_seam128_ratio": 1.0896,
+          "window_seam256_ratio": 1.0926,
+          "flicker_ratio": 1.0606,
+          "temporal_diff_rmse": 1.2168,
+          "chroma_p99_delta": 2.503,
+          "max_abs_err": 70,
+          "worst_patch_rmse": 3.776,
+          "worst_frame": 8,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 1.0666,
+        "decode_min_s": 1.05178,
+        "peak_gib": 81.96,
+        "sha256": "f1d34ecfd2ca6be82989c791ba743578fce3e5e2afa6a019eab3c528ca907271",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.099,
+          "psnr_y_min": 38.168,
+          "psnr_rgb_mean": 38.586,
+          "ssim_y_mean": 0.98327,
+          "crop_lapvar_ratio": 1.013,
+          "full_lapvar_ratio": 1.018,
+          "min_full_lapvar_ratio": 1.0018,
+          "grad_energy_ratio": 1.0013,
+          "window_seam128_ratio": 1.0524,
+          "window_seam256_ratio": 1.0552,
+          "flicker_ratio": 1.0017,
+          "temporal_diff_rmse": 2.7821,
+          "chroma_p99_delta": 3.108,
+          "max_abs_err": 65,
+          "worst_patch_rmse": 5.687,
+          "worst_frame": 57,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1344
+          ],
+          "worst_crop_yx": [
+            1056,
+            1440
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 1.04459,
+        "decode_min_s": 1.04408,
+        "peak_gib": 81.96,
+        "sha256": "d4cb9890c5d2ec191d0b2da09a3b44a86a1702d1296937d21a119d3c3773f403",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.16,
+          "psnr_y_min": 36.724,
+          "psnr_rgb_mean": 36.601,
+          "ssim_y_mean": 0.97383,
+          "crop_lapvar_ratio": 0.9836,
+          "full_lapvar_ratio": 1.0189,
+          "min_full_lapvar_ratio": 0.9791,
+          "grad_energy_ratio": 1.0167,
+          "window_seam128_ratio": 1.0258,
+          "window_seam256_ratio": 1.0231,
+          "flicker_ratio": 1.0255,
+          "temporal_diff_rmse": 3.45,
+          "chroma_p99_delta": 2.524,
+          "max_abs_err": 72,
+          "worst_patch_rmse": 6.074,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            768,
+            1440
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 1.06397,
+        "decode_min_s": 1.04104,
+        "peak_gib": 81.96,
+        "sha256": "5422133ae5e43697eecb1a75c85855a85d38deb91aa529e23149330039e94bf4",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 38.633,
+          "psnr_y_min": 34.936,
+          "psnr_rgb_mean": 38.044,
+          "ssim_y_mean": 0.9747,
+          "crop_lapvar_ratio": 1.0494,
+          "full_lapvar_ratio": 1.0564,
+          "min_full_lapvar_ratio": 0.9936,
+          "grad_energy_ratio": 1.0202,
+          "window_seam128_ratio": 1.1043,
+          "window_seam256_ratio": 1.1154,
+          "flicker_ratio": 1.004,
+          "temporal_diff_rmse": 4.4388,
+          "chroma_p99_delta": 5.252,
+          "max_abs_err": 125,
+          "worst_patch_rmse": 7.241,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            864,
+            1344
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.0449,
+        "decode_min_s": 1.04428,
+        "peak_gib": 81.96,
+        "sha256": "efce321566a24a4f8de3a1e5deb3c312eb291b40a5588b12219c8739d5915b8f",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.739,
+          "psnr_y_min": 42.613,
+          "psnr_rgb_mean": 42.609,
+          "ssim_y_mean": 0.99377,
+          "crop_lapvar_ratio": 1.0278,
+          "full_lapvar_ratio": 1.0643,
+          "min_full_lapvar_ratio": 1.037,
+          "grad_energy_ratio": 1.0126,
+          "window_seam128_ratio": 1.1545,
+          "window_seam256_ratio": 1.1524,
+          "flicker_ratio": 0.9974,
+          "temporal_diff_rmse": 2.1541,
+          "chroma_p99_delta": 2.96,
+          "max_abs_err": 62,
+          "worst_patch_rmse": 3.383,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            384
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.04822,
+        "decode_min_s": 1.045,
+        "peak_gib": 81.96,
+        "sha256": "7efc11644dbeaecf8ea382dab5203e91be2f935ac7ab6fdcb42f8488465c2ac3",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.335,
+          "psnr_y_min": 42.523,
+          "psnr_rgb_mean": 42.564,
+          "ssim_y_mean": 0.99173,
+          "crop_lapvar_ratio": 1.019,
+          "full_lapvar_ratio": 1.0352,
+          "min_full_lapvar_ratio": 1.0163,
+          "grad_energy_ratio": 1.0148,
+          "window_seam128_ratio": 1.0962,
+          "window_seam256_ratio": 1.0977,
+          "flicker_ratio": 1.0095,
+          "temporal_diff_rmse": 1.6262,
+          "chroma_p99_delta": 2.083,
+          "max_abs_err": 50,
+          "worst_patch_rmse": 3.144,
+          "worst_frame": 0,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            480,
+            960
+          ],
+          "worst_crop_yx": [
+            576,
+            384
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.05258,
+        "decode_min_s": 1.04963,
+        "peak_gib": 81.96,
+        "sha256": "6b66399c9911bbb2aeda0253777413483e7ec7e1a6f3c3944fd12a44fc964d4d",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.112,
+          "psnr_y_min": 44.352,
+          "psnr_rgb_mean": 44.223,
+          "ssim_y_mean": 0.99446,
+          "crop_lapvar_ratio": 0.9743,
+          "full_lapvar_ratio": 1.0122,
+          "min_full_lapvar_ratio": 1.0,
+          "grad_energy_ratio": 1.0205,
+          "window_seam128_ratio": 1.0733,
+          "window_seam256_ratio": 1.0814,
+          "flicker_ratio": 1.0041,
+          "temporal_diff_rmse": 1.4725,
+          "chroma_p99_delta": 2.565,
+          "max_abs_err": 48,
+          "worst_patch_rmse": 2.857,
+          "worst_frame": 56,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            672,
+            1056
+          ],
+          "worst_crop_yx": [
+            672,
+            1056
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.05541,
+        "decode_min_s": 1.05182,
+        "peak_gib": 81.96,
+        "sha256": "363f967794e96640296237e34edbe1f73f04b89c4e3b1263c8aa163a1ab47ebc",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.964,
+          "psnr_y_min": 44.65,
+          "psnr_rgb_mean": 45.065,
+          "ssim_y_mean": 0.99409,
+          "crop_lapvar_ratio": 1.0443,
+          "full_lapvar_ratio": 1.0473,
+          "min_full_lapvar_ratio": 1.0234,
+          "grad_energy_ratio": 1.0261,
+          "window_seam128_ratio": 1.1037,
+          "window_seam256_ratio": 1.0953,
+          "flicker_ratio": 0.9998,
+          "temporal_diff_rmse": 1.3205,
+          "chroma_p99_delta": 1.95,
+          "max_abs_err": 43,
+          "worst_patch_rmse": 2.725,
+          "worst_frame": 24,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1056
+          ],
+          "worst_crop_yx": [
+            672,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.05544,
+        "decode_min_s": 1.0521,
+        "peak_gib": 81.96,
+        "sha256": "39b4efddbbe5c77565fe9641c4ada023d578a4d457d0dc1b24e2404f44c3f7d8",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.591,
+          "psnr_y_min": 42.918,
+          "psnr_rgb_mean": 42.911,
+          "ssim_y_mean": 0.9915,
+          "crop_lapvar_ratio": 1.0332,
+          "full_lapvar_ratio": 1.0416,
+          "min_full_lapvar_ratio": 1.0263,
+          "grad_energy_ratio": 0.9985,
+          "window_seam128_ratio": 1.1184,
+          "window_seam256_ratio": 1.1061,
+          "flicker_ratio": 0.9993,
+          "temporal_diff_rmse": 1.7254,
+          "chroma_p99_delta": 1.912,
+          "max_abs_err": 52,
+          "worst_patch_rmse": 2.584,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            480,
+            1920
+          ],
+          "worst_crop_yx": [
+            1056,
+            2112
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 1.05957,
+        "decode_min_s": 1.04714,
+        "peak_gib": 81.96,
+        "sha256": "87c37abb2e17dbdb72d0bea3e224d66e10e4644cbf33072197075d4d72378a93",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 41.24,
+          "psnr_y_min": 40.098,
+          "psnr_rgb_mean": 40.604,
+          "ssim_y_mean": 0.98733,
+          "crop_lapvar_ratio": 1.0283,
+          "full_lapvar_ratio": 1.0957,
+          "min_full_lapvar_ratio": 1.0272,
+          "grad_energy_ratio": 1.0125,
+          "window_seam128_ratio": 1.0887,
+          "window_seam256_ratio": 1.0854,
+          "flicker_ratio": 0.9996,
+          "temporal_diff_rmse": 2.8902,
+          "chroma_p99_delta": 3.369,
+          "max_abs_err": 71,
+          "worst_patch_rmse": 4.557,
+          "worst_frame": 112,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            576,
+            1056
+          ],
+          "worst_crop_yx": [
+            576,
+            192
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "w3_a2_cascade_all4k_o5_2k",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 5.76,
+    "setup_meta": {
+      "engine": "FastH3VAECascadeEngine",
+      "cascade_profile": "all4k_o5_2k",
+      "n_nvfp4": 23,
+      "n_fp8": 1,
+      "n_fp8_attn": 24,
+      "fuse_w2_inplace": true,
+      "n_skip_whole": 0,
+      "n_skip_attn": 0,
+      "n_ridge_ffn": 24
+    },
+    "n_clips": 12,
+    "decode_mean_s": 0.51797,
+    "decode_med_s": 0.51806,
+    "max_peak_gib": 44.18,
+    "psnr_y_med": 39.703,
+    "psnr_y_min": 27.326,
+    "psnr_rgb_med": 38.698,
+    "ssim_y_med": 0.97279,
+    "crop_lapvar_min": 0.6317,
+    "crop_lapvar_med": 0.8888,
+    "grad_ratio_min": 0.9513,
+    "seam128_max": 1.4171,
+    "seam256_max": 1.4286,
+    "flicker_max": 1.0932,
+    "chroma_p99_max": 12.402,
+    "worst_patch_rmse_max": 22.01,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 0.51632,
+        "decode_min_s": 0.5074,
+        "peak_gib": 44.18,
+        "sha256": "dec54caa248424e7d1887e5989c69674dde470a23f6a5eb91c8799db9a5196b9",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.831,
+          "psnr_y_min": 43.727,
+          "psnr_rgb_mean": 45.119,
+          "ssim_y_mean": 0.98838,
+          "crop_lapvar_ratio": 1.0648,
+          "full_lapvar_ratio": 1.0307,
+          "min_full_lapvar_ratio": 0.8912,
+          "grad_energy_ratio": 1.0315,
+          "window_seam128_ratio": 1.2637,
+          "window_seam256_ratio": 1.2585,
+          "flicker_ratio": 0.9774,
+          "temporal_diff_rmse": 1.6193,
+          "chroma_p99_delta": 2.052,
+          "max_abs_err": 51,
+          "worst_patch_rmse": 3.09,
+          "worst_frame": 41,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            96,
+            1536
+          ],
+          "worst_crop_yx": [
+            96,
+            1536
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 0.51582,
+        "decode_min_s": 0.5128,
+        "peak_gib": 44.18,
+        "sha256": "501f7c5d08394efee81b17a2b3814cdcb9e1e6e4595d47d1e1f9334319487d8d",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 29.537,
+          "psnr_y_min": 27.326,
+          "psnr_rgb_mean": 29.404,
+          "ssim_y_mean": 0.89905,
+          "crop_lapvar_ratio": 0.891,
+          "full_lapvar_ratio": 0.8352,
+          "min_full_lapvar_ratio": 0.6865,
+          "grad_energy_ratio": 0.9638,
+          "window_seam128_ratio": 1.2276,
+          "window_seam256_ratio": 1.2663,
+          "flicker_ratio": 1.0005,
+          "temporal_diff_rmse": 11.3875,
+          "chroma_p99_delta": 7.775,
+          "max_abs_err": 202,
+          "worst_patch_rmse": 22.01,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 0.52027,
+        "decode_min_s": 0.51,
+        "peak_gib": 44.18,
+        "sha256": "01f6104dd13f9e85ef156b39ad882e4bd19b9bcdf017c9cdd2b97c21418f259d",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 42.686,
+          "psnr_y_min": 40.024,
+          "psnr_rgb_mean": 40.796,
+          "ssim_y_mean": 0.98979,
+          "crop_lapvar_ratio": 0.8456,
+          "full_lapvar_ratio": 0.8823,
+          "min_full_lapvar_ratio": 0.852,
+          "grad_energy_ratio": 1.0067,
+          "window_seam128_ratio": 1.2405,
+          "window_seam256_ratio": 1.2237,
+          "flicker_ratio": 1.0932,
+          "temporal_diff_rmse": 1.5878,
+          "chroma_p99_delta": 5.294,
+          "max_abs_err": 111,
+          "worst_patch_rmse": 9.391,
+          "worst_frame": 0,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 0.52084,
+        "decode_min_s": 0.51039,
+        "peak_gib": 44.18,
+        "sha256": "0b7f27f69a789ce9fdce2cd0ab18d2d26975621e04d18641e390fe30d85e4d23",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 33.106,
+          "psnr_y_min": 32.052,
+          "psnr_rgb_mean": 32.728,
+          "ssim_y_mean": 0.93672,
+          "crop_lapvar_ratio": 0.9921,
+          "full_lapvar_ratio": 0.914,
+          "min_full_lapvar_ratio": 0.8504,
+          "grad_energy_ratio": 0.9758,
+          "window_seam128_ratio": 1.2005,
+          "window_seam256_ratio": 1.1979,
+          "flicker_ratio": 1.0061,
+          "temporal_diff_rmse": 4.9702,
+          "chroma_p99_delta": 6.427,
+          "max_abs_err": 128,
+          "worst_patch_rmse": 12.702,
+          "worst_frame": 57,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1344
+          ],
+          "worst_crop_yx": [
+            1056,
+            960
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 0.51934,
+        "decode_min_s": 0.51819,
+        "peak_gib": 44.18,
+        "sha256": "f91314b1178fa572df2dc934ad5a6258428bc0d7fc3b253a949ccf47969c6222",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 31.784,
+          "psnr_y_min": 31.322,
+          "psnr_rgb_mean": 31.464,
+          "ssim_y_mean": 0.90809,
+          "crop_lapvar_ratio": 0.6317,
+          "full_lapvar_ratio": 0.6959,
+          "min_full_lapvar_ratio": 0.578,
+          "grad_energy_ratio": 0.9513,
+          "window_seam128_ratio": 1.1689,
+          "window_seam256_ratio": 1.1954,
+          "flicker_ratio": 0.9783,
+          "temporal_diff_rmse": 5.9922,
+          "chroma_p99_delta": 3.828,
+          "max_abs_err": 115,
+          "worst_patch_rmse": 11.622,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            672,
+            1344
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 0.51554,
+        "decode_min_s": 0.50985,
+        "peak_gib": 44.18,
+        "sha256": "b0735210a266f7d521e9a3f0104d436dc3aa4406333fccdf8fedd3ea540f26b7",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 33.996,
+          "psnr_y_min": 29.986,
+          "psnr_rgb_mean": 33.273,
+          "ssim_y_mean": 0.92991,
+          "crop_lapvar_ratio": 0.8866,
+          "full_lapvar_ratio": 0.8565,
+          "min_full_lapvar_ratio": 0.579,
+          "grad_energy_ratio": 0.9667,
+          "window_seam128_ratio": 1.4171,
+          "window_seam256_ratio": 1.4286,
+          "flicker_ratio": 1.0114,
+          "temporal_diff_rmse": 8.0211,
+          "chroma_p99_delta": 12.402,
+          "max_abs_err": 210,
+          "worst_patch_rmse": 13.011,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            864,
+            1344
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.51351,
+        "decode_min_s": 0.50392,
+        "peak_gib": 44.18,
+        "sha256": "c8064578058df90e01850659ace22561c93263c357f687b508c2102960c51f0a",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.19,
+          "psnr_y_min": 37.414,
+          "psnr_rgb_mean": 37.973,
+          "ssim_y_mean": 0.97579,
+          "crop_lapvar_ratio": 0.8935,
+          "full_lapvar_ratio": 0.9407,
+          "min_full_lapvar_ratio": 0.8354,
+          "grad_energy_ratio": 0.9948,
+          "window_seam128_ratio": 1.325,
+          "window_seam256_ratio": 1.3895,
+          "flicker_ratio": 0.972,
+          "temporal_diff_rmse": 3.8491,
+          "chroma_p99_delta": 6.402,
+          "max_abs_err": 129,
+          "worst_patch_rmse": 7.918,
+          "worst_frame": 24,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            384,
+            576
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.51449,
+        "decode_min_s": 0.50584,
+        "peak_gib": 44.18,
+        "sha256": "e27360a50f168abcdec60bed36e68bfa3eec44c447fea7768c78d10bf595f860",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 40.216,
+          "psnr_y_min": 39.337,
+          "psnr_rgb_mean": 39.424,
+          "ssim_y_mean": 0.97971,
+          "crop_lapvar_ratio": 0.6839,
+          "full_lapvar_ratio": 0.8829,
+          "min_full_lapvar_ratio": 0.7527,
+          "grad_energy_ratio": 0.9846,
+          "window_seam128_ratio": 1.2348,
+          "window_seam256_ratio": 1.2482,
+          "flicker_ratio": 0.987,
+          "temporal_diff_rmse": 2.4856,
+          "chroma_p99_delta": 3.968,
+          "max_abs_err": 102,
+          "worst_patch_rmse": 5.502,
+          "worst_frame": 0,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            480,
+            960
+          ],
+          "worst_crop_yx": [
+            480,
+            864
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.52048,
+        "decode_min_s": 0.52045,
+        "peak_gib": 44.18,
+        "sha256": "9d6350a164aad636756ec03d1372b25c22b03aa7bdfea94378227f222d434d9a",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 40.795,
+          "psnr_y_min": 39.918,
+          "psnr_rgb_mean": 39.972,
+          "ssim_y_mean": 0.9854,
+          "crop_lapvar_ratio": 0.8296,
+          "full_lapvar_ratio": 0.8767,
+          "min_full_lapvar_ratio": 0.8389,
+          "grad_energy_ratio": 0.9948,
+          "window_seam128_ratio": 1.2554,
+          "window_seam256_ratio": 1.2594,
+          "flicker_ratio": 0.9874,
+          "temporal_diff_rmse": 2.457,
+          "chroma_p99_delta": 5.294,
+          "max_abs_err": 123,
+          "worst_patch_rmse": 5.004,
+          "worst_frame": 56,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            672,
+            1056
+          ],
+          "worst_crop_yx": [
+            384,
+            960
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.51774,
+        "decode_min_s": 0.51569,
+        "peak_gib": 44.18,
+        "sha256": "74337c2fa44d44c06f1b2874b28b392b3dfbd3f0ea47211bcc562ad21de2d028",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 42.278,
+          "psnr_y_min": 40.409,
+          "psnr_rgb_mean": 41.607,
+          "ssim_y_mean": 0.98175,
+          "crop_lapvar_ratio": 0.7925,
+          "full_lapvar_ratio": 0.8973,
+          "min_full_lapvar_ratio": 0.85,
+          "grad_energy_ratio": 1.0036,
+          "window_seam128_ratio": 1.2396,
+          "window_seam256_ratio": 1.2909,
+          "flicker_ratio": 0.9874,
+          "temporal_diff_rmse": 1.9063,
+          "chroma_p99_delta": 3.072,
+          "max_abs_err": 69,
+          "worst_patch_rmse": 4.482,
+          "worst_frame": 24,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1056
+          ],
+          "worst_crop_yx": [
+            768,
+            1056
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.51839,
+        "decode_min_s": 0.51792,
+        "peak_gib": 44.18,
+        "sha256": "768d0cd02cc350f041f5b95c46b15e9c4a6a49485ff8c997eae9db4c83b88830",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 40.96,
+          "psnr_y_min": 39.715,
+          "psnr_rgb_mean": 40.309,
+          "ssim_y_mean": 0.96979,
+          "crop_lapvar_ratio": 1.0206,
+          "full_lapvar_ratio": 0.9633,
+          "min_full_lapvar_ratio": 0.9009,
+          "grad_energy_ratio": 0.9702,
+          "window_seam128_ratio": 1.3033,
+          "window_seam256_ratio": 1.3042,
+          "flicker_ratio": 0.9761,
+          "temporal_diff_rmse": 2.8244,
+          "chroma_p99_delta": 3.269,
+          "max_abs_err": 92,
+          "worst_patch_rmse": 4.146,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            480,
+            1920
+          ],
+          "worst_crop_yx": [
+            480,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.52288,
+        "decode_min_s": 0.51814,
+        "peak_gib": 44.18,
+        "sha256": "e4a280ed38662c6b1b0ab409a7cca693249051ea87fe6ce941349b0aa0a61c30",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 36.53,
+          "psnr_y_min": 34.933,
+          "psnr_rgb_mean": 35.844,
+          "ssim_y_mean": 0.96205,
+          "crop_lapvar_ratio": 0.9428,
+          "full_lapvar_ratio": 0.9664,
+          "min_full_lapvar_ratio": 0.7556,
+          "grad_energy_ratio": 0.9729,
+          "window_seam128_ratio": 1.2894,
+          "window_seam256_ratio": 1.2761,
+          "flicker_ratio": 0.9816,
+          "temporal_diff_rmse": 5.2967,
+          "chroma_p99_delta": 6.863,
+          "max_abs_err": 110,
+          "worst_patch_rmse": 7.853,
+          "worst_frame": 48,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            288,
+            672
+          ],
+          "worst_crop_yx": [
+            0,
+            1248
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "w3_s1_pure_zeroskip_b23fp8",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 30.144,
+    "setup_meta": {
+      "engine": "FastH3VAECascadeEngine",
+      "cascade_profile": "",
+      "n_nvfp4": 23,
+      "n_fp8": 1,
+      "n_fp8_attn": 24,
+      "fuse_w2_inplace": true,
+      "n_skip_whole": 0,
+      "n_skip_attn": 0,
+      "n_ridge_ffn": 0
+    },
+    "n_clips": 12,
+    "decode_mean_s": 0.70543,
+    "decode_med_s": 0.70639,
+    "max_peak_gib": 51.59,
+    "psnr_y_med": 44.814,
+    "psnr_y_min": 33.386,
+    "psnr_rgb_med": 44.061,
+    "ssim_y_med": 0.99212,
+    "crop_lapvar_min": 0.9742,
+    "crop_lapvar_med": 1.0177,
+    "grad_ratio_min": 0.9936,
+    "seam128_max": 1.138,
+    "seam256_max": 1.1398,
+    "flicker_max": 1.0599,
+    "chroma_p99_max": 5.368,
+    "worst_patch_rmse_max": 10.707,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 0.70897,
+        "decode_min_s": 0.70571,
+        "peak_gib": 51.59,
+        "sha256": "ed230ca9465cc55174c82e6eab6f46f705dc8d6d82e5f029e65de3b7115dd3e6",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 50.183,
+          "psnr_y_min": 48.745,
+          "psnr_rgb_mean": 49.042,
+          "ssim_y_mean": 0.99602,
+          "crop_lapvar_ratio": 1.0612,
+          "full_lapvar_ratio": 1.0733,
+          "min_full_lapvar_ratio": 1.0269,
+          "grad_energy_ratio": 1.0303,
+          "window_seam128_ratio": 1.107,
+          "window_seam256_ratio": 1.0843,
+          "flicker_ratio": 0.9931,
+          "temporal_diff_rmse": 1.0918,
+          "chroma_p99_delta": 1.432,
+          "max_abs_err": 43,
+          "worst_patch_rmse": 1.726,
+          "worst_frame": 57,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            96,
+            1536
+          ],
+          "worst_crop_yx": [
+            96,
+            1536
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 0.70708,
+        "decode_min_s": 0.6995,
+        "peak_gib": 51.59,
+        "sha256": "9db447243d2df28177fad6f2a16dc399c1fd178afdc44733549566af109a90a9",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 35.016,
+          "psnr_y_min": 33.386,
+          "psnr_rgb_mean": 34.881,
+          "ssim_y_mean": 0.96828,
+          "crop_lapvar_ratio": 1.0457,
+          "full_lapvar_ratio": 1.0294,
+          "min_full_lapvar_ratio": 1.0043,
+          "grad_energy_ratio": 1.0059,
+          "window_seam128_ratio": 1.0634,
+          "window_seam256_ratio": 1.0666,
+          "flicker_ratio": 0.9963,
+          "temporal_diff_rmse": 6.1267,
+          "chroma_p99_delta": 3.707,
+          "max_abs_err": 126,
+          "worst_patch_rmse": 10.707,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 0.70381,
+        "decode_min_s": 0.69484,
+        "peak_gib": 51.59,
+        "sha256": "d0eef095abd15114b43a83db2c7bcb5db13a3fc0c52a708b6a758396019242b3",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 46.091,
+          "psnr_y_min": 45.374,
+          "psnr_rgb_mean": 45.389,
+          "ssim_y_mean": 0.99565,
+          "crop_lapvar_ratio": 1.0235,
+          "full_lapvar_ratio": 0.9945,
+          "min_full_lapvar_ratio": 0.9861,
+          "grad_energy_ratio": 1.0155,
+          "window_seam128_ratio": 1.1035,
+          "window_seam256_ratio": 1.0947,
+          "flicker_ratio": 1.0599,
+          "temporal_diff_rmse": 1.1172,
+          "chroma_p99_delta": 2.222,
+          "max_abs_err": 79,
+          "worst_patch_rmse": 3.645,
+          "worst_frame": 8,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 0.70345,
+        "decode_min_s": 0.69839,
+        "peak_gib": 51.59,
+        "sha256": "886aa59364b814d146fd410bd7c5ad3fe5fdaebeaa0fea20123856cd556a2df8",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.318,
+          "psnr_y_min": 38.32,
+          "psnr_rgb_mean": 38.914,
+          "ssim_y_mean": 0.98345,
+          "crop_lapvar_ratio": 1.0732,
+          "full_lapvar_ratio": 1.0269,
+          "min_full_lapvar_ratio": 1.0023,
+          "grad_energy_ratio": 1.0002,
+          "window_seam128_ratio": 1.064,
+          "window_seam256_ratio": 1.0764,
+          "flicker_ratio": 1.0019,
+          "temporal_diff_rmse": 2.7212,
+          "chroma_p99_delta": 2.925,
+          "max_abs_err": 80,
+          "worst_patch_rmse": 5.424,
+          "worst_frame": 41,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1440
+          ],
+          "worst_crop_yx": [
+            0,
+            1056
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 0.70182,
+        "decode_min_s": 0.69933,
+        "peak_gib": 51.59,
+        "sha256": "ccaf6fda109f3b0ad24598dedc1c77d077469f49a814d9ddbfcde4713d89522c",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.501,
+          "psnr_y_min": 37.073,
+          "psnr_rgb_mean": 37.235,
+          "ssim_y_mean": 0.97477,
+          "crop_lapvar_ratio": 0.9925,
+          "full_lapvar_ratio": 1.0047,
+          "min_full_lapvar_ratio": 0.9863,
+          "grad_energy_ratio": 0.9982,
+          "window_seam128_ratio": 1.0443,
+          "window_seam256_ratio": 1.0495,
+          "flicker_ratio": 1.0009,
+          "temporal_diff_rmse": 3.3417,
+          "chroma_p99_delta": 2.008,
+          "max_abs_err": 66,
+          "worst_patch_rmse": 5.835,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            768,
+            1536
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 0.7001,
+        "decode_min_s": 0.6951,
+        "peak_gib": 51.59,
+        "sha256": "5acb82f018e3e1ebfd8b2c486efc8984f47f9648a5feb3416172b20c20e0d360",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.077,
+          "psnr_y_min": 35.028,
+          "psnr_rgb_mean": 38.493,
+          "ssim_y_mean": 0.97509,
+          "crop_lapvar_ratio": 1.0076,
+          "full_lapvar_ratio": 1.0052,
+          "min_full_lapvar_ratio": 0.9074,
+          "grad_energy_ratio": 1.0023,
+          "window_seam128_ratio": 1.1256,
+          "window_seam256_ratio": 1.1189,
+          "flicker_ratio": 1.0003,
+          "temporal_diff_rmse": 4.3937,
+          "chroma_p99_delta": 5.368,
+          "max_abs_err": 124,
+          "worst_patch_rmse": 7.233,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            864,
+            1344
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70608,
+        "decode_min_s": 0.69831,
+        "peak_gib": 51.59,
+        "sha256": "4fc5a0d34a6101eea81982b6c3e1db9b27360a2d47e7e425c95393c30cedf9af",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 44.523,
+          "psnr_y_min": 43.181,
+          "psnr_rgb_mean": 43.677,
+          "ssim_y_mean": 0.99395,
+          "crop_lapvar_ratio": 1.0076,
+          "full_lapvar_ratio": 1.0304,
+          "min_full_lapvar_ratio": 1.013,
+          "grad_energy_ratio": 1.0063,
+          "window_seam128_ratio": 1.138,
+          "window_seam256_ratio": 1.1398,
+          "flicker_ratio": 0.9941,
+          "temporal_diff_rmse": 2.0634,
+          "chroma_p99_delta": 2.703,
+          "max_abs_err": 70,
+          "worst_patch_rmse": 3.083,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            480
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70808,
+        "decode_min_s": 0.70144,
+        "peak_gib": 51.59,
+        "sha256": "3c21319d663a927114ce27b943d9a3eb2a4c2143cf0c3e44a3df02c1c48342fd",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.104,
+          "psnr_y_min": 44.421,
+          "psnr_rgb_mean": 44.445,
+          "ssim_y_mean": 0.99225,
+          "crop_lapvar_ratio": 1.0119,
+          "full_lapvar_ratio": 1.0157,
+          "min_full_lapvar_ratio": 1.0048,
+          "grad_energy_ratio": 1.0033,
+          "window_seam128_ratio": 1.0843,
+          "window_seam256_ratio": 1.0689,
+          "flicker_ratio": 1.0027,
+          "temporal_diff_rmse": 1.5335,
+          "chroma_p99_delta": 1.95,
+          "max_abs_err": 63,
+          "worst_patch_rmse": 2.795,
+          "worst_frame": 56,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            384,
+            960
+          ],
+          "worst_crop_yx": [
+            576,
+            288
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70671,
+        "decode_min_s": 0.69761,
+        "peak_gib": 51.59,
+        "sha256": "e594af741b6c17d5aafd00100035dc3c7b11dee1d871928c53b9d8598583e242",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 46.246,
+          "psnr_y_min": 45.279,
+          "psnr_rgb_mean": 45.411,
+          "ssim_y_mean": 0.99422,
+          "crop_lapvar_ratio": 0.9742,
+          "full_lapvar_ratio": 0.9992,
+          "min_full_lapvar_ratio": 0.9881,
+          "grad_energy_ratio": 1.0058,
+          "window_seam128_ratio": 1.0864,
+          "window_seam256_ratio": 1.0822,
+          "flicker_ratio": 0.9998,
+          "temporal_diff_rmse": 1.4125,
+          "chroma_p99_delta": 2.401,
+          "max_abs_err": 69,
+          "worst_patch_rmse": 2.476,
+          "worst_frame": 56,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            672,
+            1056
+          ],
+          "worst_crop_yx": [
+            288,
+            960
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70745,
+        "decode_min_s": 0.69555,
+        "peak_gib": 51.59,
+        "sha256": "c55bc6429cfc0baeffebe744f31a878a8244f030f06c77fd178c176a2d076dab",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 46.828,
+          "psnr_y_min": 45.363,
+          "psnr_rgb_mean": 46.11,
+          "ssim_y_mean": 0.99396,
+          "crop_lapvar_ratio": 1.0301,
+          "full_lapvar_ratio": 1.031,
+          "min_full_lapvar_ratio": 1.004,
+          "grad_energy_ratio": 1.018,
+          "window_seam128_ratio": 1.1058,
+          "window_seam256_ratio": 1.0917,
+          "flicker_ratio": 0.9987,
+          "temporal_diff_rmse": 1.2574,
+          "chroma_p99_delta": 1.761,
+          "max_abs_err": 44,
+          "worst_patch_rmse": 2.48,
+          "worst_frame": 24,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1056
+          ],
+          "worst_crop_yx": [
+            768,
+            1056
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70825,
+        "decode_min_s": 0.70714,
+        "peak_gib": 51.59,
+        "sha256": "da8366b635a6b71e2aea811f296646a45cf495634b8b75140dfc667449ab7ffb",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.98,
+          "psnr_y_min": 44.734,
+          "psnr_rgb_mean": 45.326,
+          "ssim_y_mean": 0.99199,
+          "crop_lapvar_ratio": 1.036,
+          "full_lapvar_ratio": 1.0253,
+          "min_full_lapvar_ratio": 1.0039,
+          "grad_energy_ratio": 0.9936,
+          "window_seam128_ratio": 1.1093,
+          "window_seam256_ratio": 1.1058,
+          "flicker_ratio": 0.9924,
+          "temporal_diff_rmse": 1.6661,
+          "chroma_p99_delta": 1.787,
+          "max_abs_err": 43,
+          "worst_patch_rmse": 2.272,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            480,
+            1920
+          ],
+          "worst_crop_yx": [
+            576,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.70332,
+        "decode_min_s": 0.69608,
+        "peak_gib": 51.59,
+        "sha256": "3519192142effbbe6c67d4c8c6a81aad01f42ff0b6e8acb718e1555910878b3d",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 41.958,
+          "psnr_y_min": 40.38,
+          "psnr_rgb_mean": 41.322,
+          "ssim_y_mean": 0.98775,
+          "crop_lapvar_ratio": 0.9845,
+          "full_lapvar_ratio": 1.0366,
+          "min_full_lapvar_ratio": 0.9776,
+          "grad_energy_ratio": 0.9966,
+          "window_seam128_ratio": 1.1238,
+          "window_seam256_ratio": 1.109,
+          "flicker_ratio": 0.9905,
+          "temporal_diff_rmse": 2.8376,
+          "chroma_p99_delta": 3.013,
+          "max_abs_err": 66,
+          "worst_patch_rmse": 4.583,
+          "worst_frame": 112,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            576,
+            1056
+          ],
+          "worst_crop_yx": [
+            576,
+            192
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "w3c_a_all6k_o5_2k_wo",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 6.039,
+    "setup_meta": {
+      "engine": "FastH3VAECascadeEngine",
+      "cascade_profile": "all6k_o5_2k_wo",
+      "n_nvfp4": 23,
+      "n_fp8": 1,
+      "n_fp8_attn": 24,
+      "fuse_w2_inplace": true,
+      "n_skip_whole": 0,
+      "n_skip_attn": 0,
+      "n_ridge_ffn": 24
+    },
+    "n_clips": 12,
+    "decode_mean_s": 0.58174,
+    "decode_med_s": 0.58155,
+    "max_peak_gib": 47.93,
+    "psnr_y_med": 42.249,
+    "psnr_y_min": 30.246,
+    "psnr_rgb_med": 41.564,
+    "ssim_y_med": 0.98731,
+    "crop_lapvar_min": 0.8053,
+    "crop_lapvar_med": 0.9764,
+    "grad_ratio_min": 0.983,
+    "seam128_max": 1.2122,
+    "seam256_max": 1.2447,
+    "flicker_max": 1.0998,
+    "chroma_p99_max": 8.037,
+    "worst_patch_rmse_max": 15.333,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 0.58319,
+        "decode_min_s": 0.58254,
+        "peak_gib": 47.93,
+        "sha256": "9303f04aedf5df6454ecd84988234e046a8a55ab642e9817128d124637246161",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 48.358,
+          "psnr_y_min": 46.909,
+          "psnr_rgb_mean": 47.38,
+          "ssim_y_mean": 0.99465,
+          "crop_lapvar_ratio": 1.0868,
+          "full_lapvar_ratio": 1.0742,
+          "min_full_lapvar_ratio": 0.9995,
+          "grad_energy_ratio": 1.0302,
+          "window_seam128_ratio": 1.1942,
+          "window_seam256_ratio": 1.1917,
+          "flicker_ratio": 0.9924,
+          "temporal_diff_rmse": 1.3097,
+          "chroma_p99_delta": 1.554,
+          "max_abs_err": 40,
+          "worst_patch_rmse": 2.276,
+          "worst_frame": 57,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            96,
+            1536
+          ],
+          "worst_crop_yx": [
+            96,
+            1536
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 0.58254,
+        "decode_min_s": 0.57836,
+        "peak_gib": 47.93,
+        "sha256": "645dd7e83e638410f7baec627fe55c20f1cd4e42c52e2a60f045a8434124e779",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 32.103,
+          "psnr_y_min": 30.246,
+          "psnr_rgb_mean": 31.969,
+          "ssim_y_mean": 0.94142,
+          "crop_lapvar_ratio": 0.9486,
+          "full_lapvar_ratio": 0.9806,
+          "min_full_lapvar_ratio": 0.9095,
+          "grad_energy_ratio": 1.004,
+          "window_seam128_ratio": 1.1217,
+          "window_seam256_ratio": 1.1455,
+          "flicker_ratio": 1.0045,
+          "temporal_diff_rmse": 8.4815,
+          "chroma_p99_delta": 5.525,
+          "max_abs_err": 163,
+          "worst_patch_rmse": 15.333,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 0.58447,
+        "decode_min_s": 0.57902,
+        "peak_gib": 47.93,
+        "sha256": "4c78d271c9fff35e284a2f9931a9a3951f418fb3f17fff8e596deda038b30556",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 42.977,
+          "psnr_y_min": 42.347,
+          "psnr_rgb_mean": 42.534,
+          "ssim_y_mean": 0.99358,
+          "crop_lapvar_ratio": 0.9771,
+          "full_lapvar_ratio": 0.9812,
+          "min_full_lapvar_ratio": 0.9511,
+          "grad_energy_ratio": 1.0141,
+          "window_seam128_ratio": 1.1656,
+          "window_seam256_ratio": 1.1417,
+          "flicker_ratio": 1.0998,
+          "temporal_diff_rmse": 1.3454,
+          "chroma_p99_delta": 3.21,
+          "max_abs_err": 88,
+          "worst_patch_rmse": 5.421,
+          "worst_frame": 8,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 0.58055,
+        "decode_min_s": 0.57862,
+        "peak_gib": 47.93,
+        "sha256": "52e946a0c88d03b3404d632de2648dc3a194ccc395ec16ceeeeb8fece83650a7",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 35.982,
+          "psnr_y_min": 34.891,
+          "psnr_rgb_mean": 35.627,
+          "ssim_y_mean": 0.96664,
+          "crop_lapvar_ratio": 1.0474,
+          "full_lapvar_ratio": 1.0053,
+          "min_full_lapvar_ratio": 0.9683,
+          "grad_energy_ratio": 0.9988,
+          "window_seam128_ratio": 1.1135,
+          "window_seam256_ratio": 1.1267,
+          "flicker_ratio": 1.0095,
+          "temporal_diff_rmse": 3.7299,
+          "chroma_p99_delta": 4.386,
+          "max_abs_err": 90,
+          "worst_patch_rmse": 8.922,
+          "worst_frame": 57,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1344
+          ],
+          "worst_crop_yx": [
+            1056,
+            960
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 0.58037,
+        "decode_min_s": 0.58004,
+        "peak_gib": 47.93,
+        "sha256": "ae21533b772768d52e7cc09c3c727b2f0b261e6978ecb81157bf7c121348d287",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 34.138,
+          "psnr_y_min": 33.711,
+          "psnr_rgb_mean": 33.893,
+          "ssim_y_mean": 0.94845,
+          "crop_lapvar_ratio": 0.9179,
+          "full_lapvar_ratio": 0.9546,
+          "min_full_lapvar_ratio": 0.8532,
+          "grad_energy_ratio": 1.0194,
+          "window_seam128_ratio": 1.0559,
+          "window_seam256_ratio": 1.0554,
+          "flicker_ratio": 1.0376,
+          "temporal_diff_rmse": 4.7051,
+          "chroma_p99_delta": 2.993,
+          "max_abs_err": 100,
+          "worst_patch_rmse": 8.827,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            672,
+            1344
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 0.58438,
+        "decode_min_s": 0.58131,
+        "peak_gib": 47.93,
+        "sha256": "3a505a85cf8f0eb7fb56cad107ac80ee17b14a9de207c1791bbb02f34501649a",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 36.306,
+          "psnr_y_min": 32.589,
+          "psnr_rgb_mean": 35.762,
+          "ssim_y_mean": 0.95728,
+          "crop_lapvar_ratio": 0.9161,
+          "full_lapvar_ratio": 0.9637,
+          "min_full_lapvar_ratio": 0.7892,
+          "grad_energy_ratio": 0.9926,
+          "window_seam128_ratio": 1.1891,
+          "window_seam256_ratio": 1.206,
+          "flicker_ratio": 1.0103,
+          "temporal_diff_rmse": 5.9877,
+          "chroma_p99_delta": 8.037,
+          "max_abs_err": 164,
+          "worst_patch_rmse": 9.286,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            864,
+            1344
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.58201,
+        "decode_min_s": 0.57757,
+        "peak_gib": 47.93,
+        "sha256": "a71a8944a7824e40e8906862e0aa8968ba12fbc4edc574d4891a902347beb8a0",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 41.912,
+          "psnr_y_min": 40.539,
+          "psnr_rgb_mean": 41.077,
+          "ssim_y_mean": 0.99009,
+          "crop_lapvar_ratio": 1.0188,
+          "full_lapvar_ratio": 1.0218,
+          "min_full_lapvar_ratio": 0.9795,
+          "grad_energy_ratio": 1.0046,
+          "window_seam128_ratio": 1.2122,
+          "window_seam256_ratio": 1.2447,
+          "flicker_ratio": 0.9905,
+          "temporal_diff_rmse": 2.7534,
+          "chroma_p99_delta": 4.018,
+          "max_abs_err": 84,
+          "worst_patch_rmse": 4.912,
+          "worst_frame": 48,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            480
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.5824,
+        "decode_min_s": 0.578,
+        "peak_gib": 47.93,
+        "sha256": "8ee674c4b5cee4de0ac9159eb4aebc0d84fcc8166995659ccf246182c177800d",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 42.587,
+          "psnr_y_min": 41.935,
+          "psnr_rgb_mean": 42.051,
+          "ssim_y_mean": 0.98798,
+          "crop_lapvar_ratio": 0.9757,
+          "full_lapvar_ratio": 0.9836,
+          "min_full_lapvar_ratio": 0.9337,
+          "grad_energy_ratio": 0.9971,
+          "window_seam128_ratio": 1.1563,
+          "window_seam256_ratio": 1.1661,
+          "flicker_ratio": 1.0047,
+          "temporal_diff_rmse": 1.898,
+          "chroma_p99_delta": 2.721,
+          "max_abs_err": 83,
+          "worst_patch_rmse": 3.607,
+          "worst_frame": 56,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            384,
+            960
+          ],
+          "worst_crop_yx": [
+            576,
+            384
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.57994,
+        "decode_min_s": 0.57645,
+        "peak_gib": 47.93,
+        "sha256": "c09b2b1c9e7b4e3485313e33b1e4db30a1138c778d9756ab08927417a4cefd14",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.471,
+          "psnr_y_min": 42.685,
+          "psnr_rgb_mean": 42.719,
+          "ssim_y_mean": 0.9915,
+          "crop_lapvar_ratio": 0.9611,
+          "full_lapvar_ratio": 0.9842,
+          "min_full_lapvar_ratio": 0.9705,
+          "grad_energy_ratio": 1.0067,
+          "window_seam128_ratio": 1.1597,
+          "window_seam256_ratio": 1.1517,
+          "flicker_ratio": 1.0043,
+          "temporal_diff_rmse": 1.785,
+          "chroma_p99_delta": 3.39,
+          "max_abs_err": 60,
+          "worst_patch_rmse": 3.138,
+          "worst_frame": 96,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            96,
+            96
+          ],
+          "worst_crop_yx": [
+            192,
+            1536
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.58109,
+        "decode_min_s": 0.58028,
+        "peak_gib": 47.93,
+        "sha256": "2b20185abf918ec89e166150bdbfda2879f695eb1d99e6e225a11dcabd4127b0",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.915,
+          "psnr_y_min": 41.618,
+          "psnr_rgb_mean": 43.412,
+          "ssim_y_mean": 0.99087,
+          "crop_lapvar_ratio": 1.1534,
+          "full_lapvar_ratio": 1.0277,
+          "min_full_lapvar_ratio": 0.983,
+          "grad_energy_ratio": 1.0183,
+          "window_seam128_ratio": 1.1931,
+          "window_seam256_ratio": 1.2231,
+          "flicker_ratio": 1.0034,
+          "temporal_diff_rmse": 1.5358,
+          "chroma_p99_delta": 2.222,
+          "max_abs_err": 60,
+          "worst_patch_rmse": 4.285,
+          "worst_frame": 8,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1920
+          ],
+          "worst_crop_yx": [
+            768,
+            1920
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.5802,
+        "decode_min_s": 0.57879,
+        "peak_gib": 47.93,
+        "sha256": "c369b446df2d59e9c32781287cbbe4115a5128bc1d20d026c298f368a2ee3d78",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 43.654,
+          "psnr_y_min": 42.483,
+          "psnr_rgb_mean": 43.076,
+          "ssim_y_mean": 0.98664,
+          "crop_lapvar_ratio": 1.0656,
+          "full_lapvar_ratio": 1.0291,
+          "min_full_lapvar_ratio": 0.9878,
+          "grad_energy_ratio": 0.983,
+          "window_seam128_ratio": 1.2075,
+          "window_seam256_ratio": 1.2085,
+          "flicker_ratio": 0.9929,
+          "temporal_diff_rmse": 2.1212,
+          "chroma_p99_delta": 2.259,
+          "max_abs_err": 53,
+          "worst_patch_rmse": 2.85,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            480,
+            1920
+          ],
+          "worst_crop_yx": [
+            576,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.57968,
+        "decode_min_s": 0.57767,
+        "peak_gib": 47.93,
+        "sha256": "3473f4aee5e4ecdc8d9181bd7bf234ca5cf76c86268f89115615257d8e0f19c4",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.279,
+          "psnr_y_min": 37.74,
+          "psnr_rgb_mean": 38.602,
+          "ssim_y_mean": 0.97844,
+          "crop_lapvar_ratio": 0.8053,
+          "full_lapvar_ratio": 1.0416,
+          "min_full_lapvar_ratio": 0.934,
+          "grad_energy_ratio": 0.9912,
+          "window_seam128_ratio": 1.2075,
+          "window_seam256_ratio": 1.187,
+          "flicker_ratio": 0.9918,
+          "temporal_diff_rmse": 3.8374,
+          "chroma_p99_delta": 4.486,
+          "max_abs_err": 101,
+          "worst_patch_rmse": 5.956,
+          "worst_frame": 112,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            576,
+            1056
+          ],
+          "worst_crop_yx": [
+            576,
+            192
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "w3c_b_all4k_o5_2k_skip4a",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 5.644,
+    "setup_meta": {
+      "engine": "FastH3VAECascadeEngine",
+      "cascade_profile": "all4k_o5_2k_skip4a",
+      "n_nvfp4": 23,
+      "n_fp8": 1,
+      "n_fp8_attn": 24,
+      "fuse_w2_inplace": true,
+      "n_skip_whole": 0,
+      "n_skip_attn": 4,
+      "n_ridge_ffn": 24
+    },
+    "n_clips": 12,
+    "decode_mean_s": 0.46115,
+    "decode_med_s": 0.46125,
+    "max_peak_gib": 44.11,
+    "psnr_y_med": 36.612,
+    "psnr_y_min": 26.293,
+    "psnr_rgb_med": 35.868,
+    "ssim_y_med": 0.95408,
+    "crop_lapvar_min": 0.4912,
+    "crop_lapvar_med": 0.7312,
+    "grad_ratio_min": 0.8925,
+    "seam128_max": 1.6436,
+    "seam256_max": 1.7465,
+    "flicker_max": 1.1348,
+    "chroma_p99_max": 15.142,
+    "worst_patch_rmse_max": 24.034,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 0.46382,
+        "decode_min_s": 0.45933,
+        "peak_gib": 44.11,
+        "sha256": "c5dbe58b0d7ecef33a3e938bd940f31ec12b51371ecc08fbbb96597e67162753",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 41.726,
+          "psnr_y_min": 40.104,
+          "psnr_rgb_mean": 41.455,
+          "ssim_y_mean": 0.97621,
+          "crop_lapvar_ratio": 0.4912,
+          "full_lapvar_ratio": 0.9638,
+          "min_full_lapvar_ratio": 0.7805,
+          "grad_energy_ratio": 1.0152,
+          "window_seam128_ratio": 1.2936,
+          "window_seam256_ratio": 1.3419,
+          "flicker_ratio": 0.9592,
+          "temporal_diff_rmse": 1.8609,
+          "chroma_p99_delta": 2.134,
+          "max_abs_err": 51,
+          "worst_patch_rmse": 3.927,
+          "worst_frame": 0,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            0,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            2016
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 0.46033,
+        "decode_min_s": 0.45973,
+        "peak_gib": 44.11,
+        "sha256": "3b2407669a9577751e71cd0b06401e79edba59b089ae206cdf5389651854c056",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 28.618,
+          "psnr_y_min": 26.293,
+          "psnr_rgb_mean": 28.495,
+          "ssim_y_mean": 0.87991,
+          "crop_lapvar_ratio": 0.8195,
+          "full_lapvar_ratio": 0.7102,
+          "min_full_lapvar_ratio": 0.5761,
+          "grad_energy_ratio": 0.9133,
+          "window_seam128_ratio": 1.3289,
+          "window_seam256_ratio": 1.4402,
+          "flicker_ratio": 0.971,
+          "temporal_diff_rmse": 12.4483,
+          "chroma_p99_delta": 9.868,
+          "max_abs_err": 192,
+          "worst_patch_rmse": 24.034,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 0.46259,
+        "decode_min_s": 0.45997,
+        "peak_gib": 44.11,
+        "sha256": "66e5069c83edbf5d680893b80eac900ddd45321cf17a34c7042c91a3b4d15c3d",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.996,
+          "psnr_y_min": 36.008,
+          "psnr_rgb_mean": 37.469,
+          "ssim_y_mean": 0.98766,
+          "crop_lapvar_ratio": 0.7453,
+          "full_lapvar_ratio": 0.8257,
+          "min_full_lapvar_ratio": 0.7772,
+          "grad_energy_ratio": 0.9968,
+          "window_seam128_ratio": 1.2704,
+          "window_seam256_ratio": 1.3074,
+          "flicker_ratio": 1.1348,
+          "temporal_diff_rmse": 1.7973,
+          "chroma_p99_delta": 7.8,
+          "max_abs_err": 127,
+          "worst_patch_rmse": 11.998,
+          "worst_frame": 0,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 0.46192,
+        "decode_min_s": 0.45691,
+        "peak_gib": 44.11,
+        "sha256": "0f8287489198ae7dd2297b9a0df4bf867587070541faa1f8673b10b2061ce2d9",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 31.577,
+          "psnr_y_min": 30.609,
+          "psnr_rgb_mean": 31.175,
+          "ssim_y_mean": 0.92437,
+          "crop_lapvar_ratio": 0.9965,
+          "full_lapvar_ratio": 0.853,
+          "min_full_lapvar_ratio": 0.7565,
+          "grad_energy_ratio": 0.9481,
+          "window_seam128_ratio": 1.2298,
+          "window_seam256_ratio": 1.296,
+          "flicker_ratio": 0.9911,
+          "temporal_diff_rmse": 5.4753,
+          "chroma_p99_delta": 7.912,
+          "max_abs_err": 139,
+          "worst_patch_rmse": 14.384,
+          "worst_frame": 57,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1344
+          ],
+          "worst_crop_yx": [
+            1056,
+            1056
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 0.46483,
+        "decode_min_s": 0.45952,
+        "peak_gib": 44.11,
+        "sha256": "4659c6b303b928728d2d79e860a866b8a59c656a975b21b7fd7b30895e91dbb6",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 31.198,
+          "psnr_y_min": 30.772,
+          "psnr_rgb_mean": 30.705,
+          "ssim_y_mean": 0.89267,
+          "crop_lapvar_ratio": 0.5393,
+          "full_lapvar_ratio": 0.5525,
+          "min_full_lapvar_ratio": 0.4531,
+          "grad_energy_ratio": 0.8925,
+          "window_seam128_ratio": 1.1905,
+          "window_seam256_ratio": 1.2448,
+          "flicker_ratio": 0.9329,
+          "temporal_diff_rmse": 6.2571,
+          "chroma_p99_delta": 4.524,
+          "max_abs_err": 106,
+          "worst_patch_rmse": 12.38,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            768,
+            1536
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 0.46092,
+        "decode_min_s": 0.45703,
+        "peak_gib": 44.11,
+        "sha256": "8731e2208b9e376e1ccce0486749ffa3d046cb4f1c3d110548f13de88f53f0a5",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 32.706,
+          "psnr_y_min": 28.419,
+          "psnr_rgb_mean": 31.916,
+          "ssim_y_mean": 0.91483,
+          "crop_lapvar_ratio": 0.7172,
+          "full_lapvar_ratio": 0.7668,
+          "min_full_lapvar_ratio": 0.3948,
+          "grad_energy_ratio": 0.9314,
+          "window_seam128_ratio": 1.6436,
+          "window_seam256_ratio": 1.7465,
+          "flicker_ratio": 0.9899,
+          "temporal_diff_rmse": 9.031,
+          "chroma_p99_delta": 15.142,
+          "max_abs_err": 197,
+          "worst_patch_rmse": 15.536,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            288,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.46158,
+        "decode_min_s": 0.45709,
+        "peak_gib": 44.11,
+        "sha256": "8e05896d10f951b17898ded1f58acd40044c254a0d3b984f707f6a93e4936f2e",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 36.218,
+          "psnr_y_min": 34.736,
+          "psnr_rgb_mean": 35.164,
+          "ssim_y_mean": 0.95682,
+          "crop_lapvar_ratio": 0.7608,
+          "full_lapvar_ratio": 0.8412,
+          "min_full_lapvar_ratio": 0.7601,
+          "grad_energy_ratio": 0.9745,
+          "window_seam128_ratio": 1.3667,
+          "window_seam256_ratio": 1.5461,
+          "flicker_ratio": 0.9438,
+          "temporal_diff_rmse": 4.4304,
+          "chroma_p99_delta": 8.657,
+          "max_abs_err": 157,
+          "worst_patch_rmse": 9.676,
+          "worst_frame": 48,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            480
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.4586,
+        "decode_min_s": 0.45611,
+        "peak_gib": 44.11,
+        "sha256": "881e1aced6c3e8fcede727ed5fddada0dbf0333c224a6aac5e2b97abc90cab42",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.006,
+          "psnr_y_min": 35.567,
+          "psnr_rgb_mean": 36.573,
+          "ssim_y_mean": 0.97447,
+          "crop_lapvar_ratio": 0.5543,
+          "full_lapvar_ratio": 0.7831,
+          "min_full_lapvar_ratio": 0.6288,
+          "grad_energy_ratio": 0.9609,
+          "window_seam128_ratio": 1.2489,
+          "window_seam256_ratio": 1.3287,
+          "flicker_ratio": 0.9689,
+          "temporal_diff_rmse": 2.7671,
+          "chroma_p99_delta": 5.13,
+          "max_abs_err": 102,
+          "worst_patch_rmse": 7.347,
+          "worst_frame": 0,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            480,
+            960
+          ],
+          "worst_crop_yx": [
+            480,
+            864
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.45897,
+        "decode_min_s": 0.45717,
+        "peak_gib": 44.11,
+        "sha256": "e0978b2ae8b7a3809ea4894e990731af2eb36e41ce8083d9bcfbcc3cf4fa587b",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.938,
+          "psnr_y_min": 36.993,
+          "psnr_rgb_mean": 37.431,
+          "ssim_y_mean": 0.97653,
+          "crop_lapvar_ratio": 0.7072,
+          "full_lapvar_ratio": 0.7897,
+          "min_full_lapvar_ratio": 0.7428,
+          "grad_energy_ratio": 0.9699,
+          "window_seam128_ratio": 1.2714,
+          "window_seam256_ratio": 1.3383,
+          "flicker_ratio": 0.9669,
+          "temporal_diff_rmse": 2.7674,
+          "chroma_p99_delta": 7.313,
+          "max_abs_err": 97,
+          "worst_patch_rmse": 6.19,
+          "worst_frame": 104,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            96,
+            96
+          ],
+          "worst_crop_yx": [
+            96,
+            192
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.45841,
+        "decode_min_s": 0.4554,
+        "peak_gib": 44.11,
+        "sha256": "82d375bfc2133da589434c5e5cd17d8dbc92a2ba9e0ba0371c459a17cdadb7bf",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.234,
+          "psnr_y_min": 37.283,
+          "psnr_rgb_mean": 38.821,
+          "ssim_y_mean": 0.96734,
+          "crop_lapvar_ratio": 0.7161,
+          "full_lapvar_ratio": 0.7979,
+          "min_full_lapvar_ratio": 0.7444,
+          "grad_energy_ratio": 0.9797,
+          "window_seam128_ratio": 1.2512,
+          "window_seam256_ratio": 1.3707,
+          "flicker_ratio": 0.9721,
+          "temporal_diff_rmse": 2.126,
+          "chroma_p99_delta": 3.704,
+          "max_abs_err": 80,
+          "worst_patch_rmse": 5.296,
+          "worst_frame": 24,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1056
+          ],
+          "worst_crop_yx": [
+            672,
+            1056
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.45873,
+        "decode_min_s": 0.4582,
+        "peak_gib": 44.11,
+        "sha256": "d3feafafd41a7b64ece506603766d5959770836765894915b7a79390f2e32691",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.896,
+          "psnr_y_min": 36.647,
+          "psnr_rgb_mean": 37.461,
+          "ssim_y_mean": 0.94499,
+          "crop_lapvar_ratio": 0.9784,
+          "full_lapvar_ratio": 0.8962,
+          "min_full_lapvar_ratio": 0.8012,
+          "grad_energy_ratio": 0.9524,
+          "window_seam128_ratio": 1.3655,
+          "window_seam256_ratio": 1.4076,
+          "flicker_ratio": 0.9526,
+          "temporal_diff_rmse": 3.2463,
+          "chroma_p99_delta": 4.17,
+          "max_abs_err": 98,
+          "worst_patch_rmse": 5.805,
+          "worst_frame": 104,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            384,
+            1632
+          ],
+          "worst_crop_yx": [
+            384,
+            1536
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.46313,
+        "decode_min_s": 0.45672,
+        "peak_gib": 44.11,
+        "sha256": "9f00a62042c80bc6d810fd3215d7cf888a96000ecc2a278e91e2006226b5fb5a",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 34.546,
+          "psnr_y_min": 32.856,
+          "psnr_rgb_mean": 33.989,
+          "ssim_y_mean": 0.95133,
+          "crop_lapvar_ratio": 0.8594,
+          "full_lapvar_ratio": 0.9028,
+          "min_full_lapvar_ratio": 0.6398,
+          "grad_energy_ratio": 0.9468,
+          "window_seam128_ratio": 1.3978,
+          "window_seam256_ratio": 1.4444,
+          "flicker_ratio": 0.956,
+          "temporal_diff_rmse": 6.1473,
+          "chroma_p99_delta": 9.414,
+          "max_abs_err": 115,
+          "worst_patch_rmse": 9.906,
+          "worst_frame": 48,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            288,
+            672
+          ],
+          "worst_crop_yx": [
+            0,
+            1248
+          ]
+        }
+      }
+    }
+  },
+  {
+    "method": "w3c_s_outer5_2k_clean",
+    "split": "sealed_v2",
+    "gpu": "NVIDIA GB200",
+    "single_gpu_only": true,
+    "weights_sha256_expected": "b7527bf0dbac4b4ffc37e106478e5caabc96894f29cd1ebfe38cea0b44982eb0",
+    "setup_s": 11.964,
+    "setup_meta": {
+      "engine": "FastH3VAECascadeEngine",
+      "cascade_profile": "outer5_2k_only5",
+      "n_nvfp4": 23,
+      "n_fp8": 1,
+      "n_fp8_attn": 24,
+      "fuse_w2_inplace": true,
+      "n_skip_whole": 0,
+      "n_skip_attn": 0,
+      "n_ridge_ffn": 5
+    },
+    "n_clips": 12,
+    "decode_mean_s": 0.6512,
+    "decode_med_s": 0.64658,
+    "max_peak_gib": 51.48,
+    "psnr_y_med": 44.306,
+    "psnr_y_min": 33.243,
+    "psnr_rgb_med": 43.549,
+    "ssim_y_med": 0.99175,
+    "crop_lapvar_min": 0.9246,
+    "crop_lapvar_med": 1.0229,
+    "grad_ratio_min": 0.9921,
+    "seam128_max": 1.1434,
+    "seam256_max": 1.1556,
+    "flicker_max": 1.0647,
+    "chroma_p99_max": 5.572,
+    "worst_patch_rmse_max": 10.863,
+    "clips": {
+      "real_ho2_01": {
+        "domain": "real",
+        "decode_med_s": 0.64405,
+        "decode_min_s": 0.64224,
+        "peak_gib": 51.48,
+        "sha256": "6d89f7426c66f1eb2f19435b5e175a17e2a69c0d039de4e2c011d66fe721ada0",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 49.828,
+          "psnr_y_min": 48.326,
+          "psnr_rgb_mean": 48.72,
+          "ssim_y_mean": 0.99575,
+          "crop_lapvar_ratio": 1.0527,
+          "full_lapvar_ratio": 1.0857,
+          "min_full_lapvar_ratio": 1.0377,
+          "grad_energy_ratio": 1.032,
+          "window_seam128_ratio": 1.1076,
+          "window_seam256_ratio": 1.0867,
+          "flicker_ratio": 0.9905,
+          "temporal_diff_rmse": 1.1198,
+          "chroma_p99_delta": 1.463,
+          "max_abs_err": 43,
+          "worst_patch_rmse": 1.769,
+          "worst_frame": 57,
+          "peak_motion_frame": 95,
+          "detail_crop_yx": [
+            96,
+            1536
+          ],
+          "worst_crop_yx": [
+            96,
+            1536
+          ]
+        }
+      },
+      "real_ho2_02": {
+        "domain": "real",
+        "decode_med_s": 0.66462,
+        "decode_min_s": 0.64512,
+        "peak_gib": 51.48,
+        "sha256": "03479acb21cdd1432f7c5487becffeb6924a0ab84ef602088ade0c5a12c2af27",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 34.838,
+          "psnr_y_min": 33.243,
+          "psnr_rgb_mean": 34.703,
+          "ssim_y_mean": 0.96746,
+          "crop_lapvar_ratio": 1.042,
+          "full_lapvar_ratio": 1.0254,
+          "min_full_lapvar_ratio": 1.001,
+          "grad_energy_ratio": 1.0049,
+          "window_seam128_ratio": 1.0651,
+          "window_seam256_ratio": 1.0741,
+          "flicker_ratio": 0.9961,
+          "temporal_diff_rmse": 6.2147,
+          "chroma_p99_delta": 3.824,
+          "max_abs_err": 156,
+          "worst_patch_rmse": 10.863,
+          "worst_frame": 57,
+          "peak_motion_frame": 50,
+          "detail_crop_yx": [
+            0,
+            192
+          ],
+          "worst_crop_yx": [
+            0,
+            192
+          ]
+        }
+      },
+      "real_ho2_03": {
+        "domain": "real",
+        "decode_med_s": 0.66279,
+        "decode_min_s": 0.63771,
+        "peak_gib": 51.48,
+        "sha256": "a387a254e37c7b05030e916fca7c3e0b716f7aa05b576d0bfdc138ee6bc13e83",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.473,
+          "psnr_y_min": 44.914,
+          "psnr_rgb_mean": 44.898,
+          "ssim_y_mean": 0.99552,
+          "crop_lapvar_ratio": 1.0199,
+          "full_lapvar_ratio": 0.9927,
+          "min_full_lapvar_ratio": 0.9821,
+          "grad_energy_ratio": 1.0158,
+          "window_seam128_ratio": 1.1032,
+          "window_seam256_ratio": 1.0909,
+          "flicker_ratio": 1.0647,
+          "temporal_diff_rmse": 1.1394,
+          "chroma_p99_delta": 2.398,
+          "max_abs_err": 60,
+          "worst_patch_rmse": 3.745,
+          "worst_frame": 8,
+          "peak_motion_frame": 17,
+          "detail_crop_yx": [
+            384,
+            768
+          ],
+          "worst_crop_yx": [
+            384,
+            768
+          ]
+        }
+      },
+      "real_ho2_04": {
+        "domain": "real",
+        "decode_med_s": 0.66532,
+        "decode_min_s": 0.65282,
+        "peak_gib": 51.48,
+        "sha256": "f4e3a7639cc3df9429e2d39caee0589673b6fbc6dae8a91c5ec9533aed33cad8",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 39.011,
+          "psnr_y_min": 38.065,
+          "psnr_rgb_mean": 38.629,
+          "ssim_y_mean": 0.98261,
+          "crop_lapvar_ratio": 1.0663,
+          "full_lapvar_ratio": 1.0266,
+          "min_full_lapvar_ratio": 1.0061,
+          "grad_energy_ratio": 1.0003,
+          "window_seam128_ratio": 1.0606,
+          "window_seam256_ratio": 1.0614,
+          "flicker_ratio": 1.007,
+          "temporal_diff_rmse": 2.7986,
+          "chroma_p99_delta": 2.993,
+          "max_abs_err": 69,
+          "worst_patch_rmse": 5.537,
+          "worst_frame": 41,
+          "peak_motion_frame": 35,
+          "detail_crop_yx": [
+            1056,
+            1440
+          ],
+          "worst_crop_yx": [
+            1056,
+            1440
+          ]
+        }
+      },
+      "real_ho2_05": {
+        "domain": "real",
+        "decode_med_s": 0.647,
+        "decode_min_s": 0.63561,
+        "peak_gib": 51.48,
+        "sha256": "f81ee5cd84006f336081667623ae5f1931646e77cdb54c5dc4dc398a792db38f",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 37.419,
+          "psnr_y_min": 37.012,
+          "psnr_rgb_mean": 37.127,
+          "ssim_y_mean": 0.97419,
+          "crop_lapvar_ratio": 0.963,
+          "full_lapvar_ratio": 0.9889,
+          "min_full_lapvar_ratio": 0.9721,
+          "grad_energy_ratio": 0.9938,
+          "window_seam128_ratio": 1.0502,
+          "window_seam256_ratio": 1.053,
+          "flicker_ratio": 0.9961,
+          "temporal_diff_rmse": 3.3766,
+          "chroma_p99_delta": 2.07,
+          "max_abs_err": 68,
+          "worst_patch_rmse": 5.91,
+          "worst_frame": 114,
+          "peak_motion_frame": 110,
+          "detail_crop_yx": [
+            672,
+            1536
+          ],
+          "worst_crop_yx": [
+            768,
+            1440
+          ]
+        }
+      },
+      "real_ho2_06": {
+        "domain": "real",
+        "decode_med_s": 0.65623,
+        "decode_min_s": 0.65237,
+        "peak_gib": 51.48,
+        "sha256": "b94818aa29e43b72c1bea282a14c8a77bc62dc877ed9a06d9ef3b65c5fce9148",
+        "visual": {
+          "frames": 123,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 38.805,
+          "psnr_y_min": 34.89,
+          "psnr_rgb_mean": 38.233,
+          "ssim_y_mean": 0.97403,
+          "crop_lapvar_ratio": 0.9997,
+          "full_lapvar_ratio": 1.0067,
+          "min_full_lapvar_ratio": 0.8996,
+          "grad_energy_ratio": 1.0025,
+          "window_seam128_ratio": 1.1156,
+          "window_seam256_ratio": 1.1159,
+          "flicker_ratio": 1.0018,
+          "temporal_diff_rmse": 4.5012,
+          "chroma_p99_delta": 5.572,
+          "max_abs_err": 158,
+          "worst_patch_rmse": 7.491,
+          "worst_frame": 81,
+          "peak_motion_frame": 60,
+          "detail_crop_yx": [
+            288,
+            1440
+          ],
+          "worst_crop_yx": [
+            864,
+            1344
+          ]
+        }
+      },
+      "h3_ho2_01": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.6563,
+        "decode_min_s": 0.63995,
+        "peak_gib": 51.48,
+        "sha256": "949ae93bd18b2fdd309bac9eaa852aaa278e59e374dd81f39e18383413cc2300",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 44.021,
+          "psnr_y_min": 42.769,
+          "psnr_rgb_mean": 43.172,
+          "ssim_y_mean": 0.99367,
+          "crop_lapvar_ratio": 1.0258,
+          "full_lapvar_ratio": 1.0367,
+          "min_full_lapvar_ratio": 1.0071,
+          "grad_energy_ratio": 1.0088,
+          "window_seam128_ratio": 1.1434,
+          "window_seam256_ratio": 1.1556,
+          "flicker_ratio": 0.9965,
+          "temporal_diff_rmse": 2.1134,
+          "chroma_p99_delta": 2.925,
+          "max_abs_err": 80,
+          "worst_patch_rmse": 3.251,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            672,
+            2112
+          ],
+          "worst_crop_yx": [
+            0,
+            480
+          ]
+        }
+      },
+      "h3_ho2_02": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.64446,
+        "decode_min_s": 0.64143,
+        "peak_gib": 51.48,
+        "sha256": "89e95d4e118d7982f71e2a6eee93d62f0250ee86ab75272f02ef87444d2f1ef5",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 44.592,
+          "psnr_y_min": 43.968,
+          "psnr_rgb_mean": 43.927,
+          "ssim_y_mean": 0.992,
+          "crop_lapvar_ratio": 1.0114,
+          "full_lapvar_ratio": 1.0146,
+          "min_full_lapvar_ratio": 1.0013,
+          "grad_energy_ratio": 1.0039,
+          "window_seam128_ratio": 1.0959,
+          "window_seam256_ratio": 1.097,
+          "flicker_ratio": 1.0056,
+          "temporal_diff_rmse": 1.5598,
+          "chroma_p99_delta": 2.222,
+          "max_abs_err": 61,
+          "worst_patch_rmse": 2.813,
+          "worst_frame": 56,
+          "peak_motion_frame": 51,
+          "detail_crop_yx": [
+            384,
+            960
+          ],
+          "worst_crop_yx": [
+            576,
+            384
+          ]
+        }
+      },
+      "h3_ho2_03": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.64195,
+        "decode_min_s": 0.64107,
+        "peak_gib": 51.48,
+        "sha256": "57e2779dd2c297d03957c5359e3d441d5c1c03ae67bc53394468c611f777a6f1",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.349,
+          "psnr_y_min": 44.069,
+          "psnr_rgb_mean": 44.659,
+          "ssim_y_mean": 0.99428,
+          "crop_lapvar_ratio": 1.0136,
+          "full_lapvar_ratio": 1.0068,
+          "min_full_lapvar_ratio": 0.9938,
+          "grad_energy_ratio": 1.0071,
+          "window_seam128_ratio": 1.1008,
+          "window_seam256_ratio": 1.1,
+          "flicker_ratio": 1.0039,
+          "temporal_diff_rmse": 1.4476,
+          "chroma_p99_delta": 2.55,
+          "max_abs_err": 49,
+          "worst_patch_rmse": 2.743,
+          "worst_frame": 112,
+          "peak_motion_frame": 75,
+          "detail_crop_yx": [
+            96,
+            96
+          ],
+          "worst_crop_yx": [
+            96,
+            96
+          ]
+        }
+      },
+      "h3_ho2_04": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.64332,
+        "decode_min_s": 0.63593,
+        "peak_gib": 51.48,
+        "sha256": "dc3a52facf733173bde086e107d08ce5b007b99fcdbe3e90309883b288f48384",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 46.121,
+          "psnr_y_min": 44.431,
+          "psnr_rgb_mean": 45.455,
+          "ssim_y_mean": 0.99334,
+          "crop_lapvar_ratio": 1.0466,
+          "full_lapvar_ratio": 1.0296,
+          "min_full_lapvar_ratio": 1.0028,
+          "grad_energy_ratio": 1.0216,
+          "window_seam128_ratio": 1.1075,
+          "window_seam256_ratio": 1.1198,
+          "flicker_ratio": 1.002,
+          "temporal_diff_rmse": 1.2804,
+          "chroma_p99_delta": 1.955,
+          "max_abs_err": 41,
+          "worst_patch_rmse": 3.15,
+          "worst_frame": 8,
+          "peak_motion_frame": 25,
+          "detail_crop_yx": [
+            768,
+            1920
+          ],
+          "worst_crop_yx": [
+            768,
+            1920
+          ]
+        }
+      },
+      "h3_ho2_05": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.64615,
+        "decode_min_s": 0.6325,
+        "peak_gib": 51.48,
+        "sha256": "b62783892cb332115776d77fbfe9c4ef819e1bf2d316304ff9042330ae6fc025",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 45.641,
+          "psnr_y_min": 44.268,
+          "psnr_rgb_mean": 44.969,
+          "ssim_y_mean": 0.99151,
+          "crop_lapvar_ratio": 1.0356,
+          "full_lapvar_ratio": 1.0252,
+          "min_full_lapvar_ratio": 0.998,
+          "grad_energy_ratio": 0.9921,
+          "window_seam128_ratio": 1.1104,
+          "window_seam256_ratio": 1.1119,
+          "flicker_ratio": 0.9919,
+          "temporal_diff_rmse": 1.7058,
+          "chroma_p99_delta": 1.912,
+          "max_abs_err": 49,
+          "worst_patch_rmse": 2.429,
+          "worst_frame": 56,
+          "peak_motion_frame": 55,
+          "detail_crop_yx": [
+            480,
+            1920
+          ],
+          "worst_crop_yx": [
+            480,
+            1728
+          ]
+        }
+      },
+      "h3_ho2_06": {
+        "domain": "h3_generated",
+        "decode_med_s": 0.6422,
+        "decode_min_s": 0.64184,
+        "peak_gib": 51.48,
+        "sha256": "7397d560ad5f8b98accbd7f74dc235d5a2154c87dea1d3cc8c67cbb0bc8d21e9",
+        "visual": {
+          "frames": 121,
+          "resolution": "2560x1440",
+          "psnr_y_mean": 41.745,
+          "psnr_y_min": 40.16,
+          "psnr_rgb_mean": 41.096,
+          "ssim_y_mean": 0.98736,
+          "crop_lapvar_ratio": 0.9246,
+          "full_lapvar_ratio": 1.0307,
+          "min_full_lapvar_ratio": 0.9706,
+          "grad_energy_ratio": 0.996,
+          "window_seam128_ratio": 1.1187,
+          "window_seam256_ratio": 1.111,
+          "flicker_ratio": 0.9911,
+          "temporal_diff_rmse": 2.8939,
+          "chroma_p99_delta": 3.21,
+          "max_abs_err": 77,
+          "worst_patch_rmse": 4.869,
+          "worst_frame": 112,
+          "peak_motion_frame": 100,
+          "detail_crop_yx": [
+            576,
+            1056
+          ],
+          "worst_crop_yx": [
+            576,
+            192
+          ]
+        }
+      }
+    }
+  }
+]

@@ -10,4 +10,6 @@ __pycache__/
 scratch/
 *.DS_Store
 visuals/dev12_*_inspect/
+visuals/sealed_*_inspect/
+
 

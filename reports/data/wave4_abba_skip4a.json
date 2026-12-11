@@ -1,0 +1,31 @@
+{
+  "gpu": "NVIDIA GB200",
+  "clip": "real_dev01",
+  "baseline": "official_fast_h3_vae_v2",
+  "cycles": 3,
+  "pairs": {
+    "w3c_b_all4k_o5_2k_skip4a": {
+      "baseline_med_s": 1.57495,
+      "candidate_med_s": 0.46029,
+      "speedup": 3.4216,
+      "baseline_drift_pct": 0.477,
+      "candidate_drift_pct": 0.549,
+      "baseline_passes_s": [
+        1.57514,
+        1.57156,
+        1.57433,
+        1.57697,
+        1.57907,
+        1.57477
+      ],
+      "candidate_passes_s": [
+        0.46013,
+        0.46048,
+        0.46116,
+        0.46027,
+        0.46032,
+        0.45863
+      ]
+    }
+  }
+}

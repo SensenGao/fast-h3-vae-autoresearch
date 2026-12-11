@@ -46,11 +46,13 @@ METHODS_TO_BENCH = [
 
 
 def _write_mp4_devshm(frames_cpu_u8, out_mp4: Path, fps: int = 24) -> float:
-    """Stream RGB uint8 (F, H, W, 3) to `/dev/shm` H.264 MP4 (ultrafast/veryfast matched rc-lookahead=6)."""
+    """Stream RGB uint8 (F, H, W, 3) to `/dev/shm` H.264 MP4 (matched rc-lookahead=6)."""
+    import imageio_ffmpeg
+    ffmpeg_bin = imageio_ffmpeg.get_ffmpeg_exe()
     F, H, W, C = frames_cpu_u8.shape
     t0 = time.perf_counter()
     cmd = [
-        "ffmpeg", "-y", "-loglevel", "error",
+        ffmpeg_bin, "-y", "-loglevel", "error",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
         "-x264-params", "rc-lookahead=6:threads=32", "-pix_fmt", "yuv420p",

@@ -1,0 +1,78 @@
+{
+  "gpu": "NVIDIA GB200",
+  "split": "sealed_v2",
+  "clips": [
+    "real_ho2_01",
+    "real_ho2_04",
+    "h3_ho2_01",
+    "h3_ho2_04"
+  ],
+  "methods": {
+    "official_fast_h3_vae_v2": {
+      "decode_med_s": 1.565,
+      "d2h_med_s": 0.0137,
+      "mp4_write_med_s": 0.6312,
+      "decode_plus_write_med_s": 2.2019,
+      "mp4_mb_med": 8.94,
+      "e2e_with_p3_hyper9_s": 8.578,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 10.14,
+      "e2e_with_w19_ms26x_s": 7.554,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 11.52
+    },
+    "ref_fastvae7c_nvfp4": {
+      "decode_med_s": 1.0523,
+      "d2h_med_s": 0.0137,
+      "mp4_write_med_s": 0.6361,
+      "decode_plus_write_med_s": 1.6995,
+      "mp4_mb_med": 9.82,
+      "e2e_with_p3_hyper9_s": 8.075,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 10.78,
+      "e2e_with_w19_ms26x_s": 7.052,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 12.34
+    },
+    "w3c_s_outer5_2k_clean": {
+      "decode_med_s": 0.6343,
+      "d2h_med_s": 0.011,
+      "mp4_write_med_s": 0.6196,
+      "decode_plus_write_med_s": 1.2628,
+      "mp4_mb_med": 9.57,
+      "e2e_with_p3_hyper9_s": 7.639,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 11.39,
+      "e2e_with_w19_ms26x_s": 6.615,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 13.15
+    },
+    "w3c_a_all6k_o5_2k_wo": {
+      "decode_med_s": 0.579,
+      "d2h_med_s": 0.011,
+      "mp4_write_med_s": 0.6162,
+      "decode_plus_write_med_s": 1.2059,
+      "mp4_mb_med": 9.83,
+      "e2e_with_p3_hyper9_s": 7.582,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 11.48,
+      "e2e_with_w19_ms26x_s": 6.558,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 13.27
+    },
+    "w3_a2_cascade_all4k_o5_2k": {
+      "decode_med_s": 0.5106,
+      "d2h_med_s": 0.011,
+      "mp4_write_med_s": 0.6518,
+      "decode_plus_write_med_s": 1.1733,
+      "mp4_mb_med": 10.19,
+      "e2e_with_p3_hyper9_s": 7.549,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 11.53,
+      "e2e_with_w19_ms26x_s": 6.525,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 13.33
+    },
+    "w3c_b_all4k_o5_2k_skip4a": {
+      "decode_med_s": 0.4569,
+      "d2h_med_s": 0.011,
+      "mp4_write_med_s": 0.6194,
+      "decode_plus_write_med_s": 1.0887,
+      "mp4_mb_med": 10.38,
+      "e2e_with_p3_hyper9_s": 7.465,
+      "e2e_with_p3_hyper9_speedup_vs_87s": 11.66,
+      "e2e_with_w19_ms26x_s": 6.441,
+      "e2e_with_w19_ms26x_speedup_vs_87s": 13.51
+    }
+  }
+}

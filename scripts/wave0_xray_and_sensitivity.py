@@ -28,7 +28,8 @@ from fast_h3_vae_ar.paths import (
 from fast_h3_vae_ar.visual_eval import evaluate_decoded_frames
 
 
-def _decode_from_G(e: Any, mean: torch.Tensor, std: torch.Tensor, real_frames: int) -> np.ndarray:
+@torch.no_grad()
+def _decode_from_G_gpu(e: Any, mean: torch.Tensor, std: torch.Tensor, real_frames: int) -> torch.Tensor:
     from ref2va_ic.fast_vae.noncausal_fast import _nc_unpatch_kernel
 
     out = torch.empty((1, 3, e.NF, e.H * 16, e.W * 16), device=e.dev, dtype=torch.float32)
@@ -36,8 +37,39 @@ def _decode_from_G(e: Any, mean: torch.Tensor, std: torch.Tensor, real_frames: i
         e.G, e.bhead, out, e.H, e.W, e.NF, e.r.block, e.r.frames_to_trim,
         BLOCK=triton.next_power_of_2(e.W * 16), num_warps=4,
     )
-    rgb = (out * std + mean).clamp_(0, 1).mul_(255).round_().to(torch.uint8)[0].permute(1, 2, 3, 0)[:real_frames]
-    return rgb.cpu().numpy()
+    return (out * std + mean).clamp_(0, 1).mul_(255).round_().to(torch.uint8)[0].permute(1, 2, 3, 0)[:real_frames]
+
+
+@torch.no_grad()
+def _gpu_fast_metrics(ref_u8_g: torch.Tensor, cand_u8_g: torch.Tensor) -> dict[str, float]:
+    """Exact GPU Y-PSNR, full Laplacian ratio, and 128px seam ratio across 12 evenly spaced frames (~3ms)."""
+    F = ref_u8_g.shape[0]
+    idx = torch.linspace(0, F - 1, 12, device=ref_u8_g.device).round().long()
+    rf = ref_u8_g.index_select(0, idx).float()
+    cf = cand_u8_g.index_select(0, idx).float()
+    yr = 0.2126 * rf[..., 0] + 0.7152 * rf[..., 1] + 0.0722 * rf[..., 2]
+    yc = 0.2126 * cf[..., 0] + 0.7152 * cf[..., 1] + 0.0722 * cf[..., 2]
+    mse = (yr - yc).pow(2).mean().item()
+    psnr_y = 99.0 if mse < 1e-10 else float(10.0 * np.log10((255.0 * 255.0) / mse))
+
+    def _lap_var(y: torch.Tensor) -> float:
+        lap = -4.0 * y[:, 1:-1, 1:-1] + y[:, :-2, 1:-1] + y[:, 2:, 1:-1] + y[:, 1:-1, :-2] + y[:, 1:-1, 2:]
+        return float(lap.var().item())
+
+    lap_r = _lap_var(yr)
+    lap_c = _lap_var(yc)
+
+    def _seam128(y: torch.Tensor) -> float:
+        xs = torch.arange(128, y.shape[2] - 2, 128, device=y.device)
+        vb = (y[:, :, xs] - y[:, :, xs - 1]).abs().mean()
+        vi = 0.5 * ((y[:, :, xs - 1] - y[:, :, xs - 2]).abs().mean() + (y[:, :, xs + 1] - y[:, :, xs]).abs().mean())
+        ys = torch.arange(128, y.shape[1] - 2, 128, device=y.device)
+        hb = (y[:, ys, :] - y[:, ys - 1, :]).abs().mean()
+        hi = 0.5 * ((y[:, ys - 1, :] - y[:, ys - 2, :]).abs().mean() + (y[:, ys + 1, :] - y[:, ys, :]).abs().mean())
+        return float((0.5 * (vb + hb) / torch.clamp(0.5 * (vi + hi), min=1e-6)).item())
+
+    seam_rat = _seam128(yc) / max(_seam128(yr), 1e-6)
+    return {"psnr_y": psnr_y, "lap_ratio": lap_c / max(lap_r, 1e-6), "seam128": seam_rat}
 
 
 @torch.no_grad()
@@ -334,28 +366,26 @@ def _run_perturbed_step(
     torch.mm(e._hln, e._whead_bf.t(), out_dtype=torch.float32, out=e.G)
 
 
-def run_24layer_sensitivity(vae: Any, dev4_latents: list[tuple[str, torch.Tensor, int, np.ndarray]]) -> dict[str, Any]:
-    """Run exhaustive 24-layer LOO sensitivity scan on 2 representative dev4 clips (1 real + 1 h3) for fast speed."""
+def run_24layer_sensitivity(vae: Any, dev4_latents: list[tuple[str, torch.Tensor, int, torch.Tensor]]) -> dict[str, Any]:
+    """Run exhaustive 24-layer LOO sensitivity scan on 2 representative dev4 clips (real_dev01 + h3_dev01) on GPU."""
     _, T, H, W = TARGET_LATENT_SHAPE
     e = vae._get(T, H, W)
     probe_clips = [dev4_latents[0], dev4_latents[1]]  # real_dev01 + h3_dev01
     ch_imp = torch.load(VAE_EXP_ROOT / "profiles" / "wave0_swiglu_ch_imp_dev01.pt", map_location="cpu")
 
     def _eval_cfg(**kw) -> dict[str, float]:
-        psnrs, ssims, laps, seams = [], [], [], []
-        for cid, z_g, rf, ref_u8 in probe_clips:
+        psnrs, laps, seams = [], [], []
+        for cid, z_g, rf, ref_u8_g in probe_clips:
             z5 = z_g.transpose(0, 1)[None].float().contiguous()
             _run_perturbed_step(e, z5, **kw)
-            cand_u8 = _decode_from_G(e, vae.mean, vae.std, rf)
-            m = evaluate_decoded_frames(ref_u8, cand_u8)
-            psnrs.append(m["psnr_y_mean"])
-            ssims.append(m["ssim_y_mean"])
-            laps.append(m["crop_lapvar_ratio"])
-            seams.append(m["window_seam128_ratio"])
+            cand_u8_g = _decode_from_G_gpu(e, vae.mean, vae.std, rf)
+            m = _gpu_fast_metrics(ref_u8_g, cand_u8_g)
+            psnrs.append(m["psnr_y"])
+            laps.append(m["lap_ratio"])
+            seams.append(m["seam128"])
         return {
             "psnr_y": round(statistics.mean(psnrs), 3),
-            "ssim_y": round(statistics.mean(ssims), 5),
-            "crop_lap": round(statistics.mean(laps), 4),
+            "lap_ratio": round(statistics.mean(laps), 4),
             "seam128": round(max(seams), 4),
         }
 
@@ -371,7 +401,7 @@ def run_24layer_sensitivity(vae: Any, dev4_latents: list[tuple[str, torch.Tensor
     }
     print("=== WAVE-0 GLOBAL TESTS ===", flush=True)
     for k, v in global_tests.items():
-        print(f"  {k:28s}: PSNR={v['psnr_y']:.2f}dB SSIM={v['ssim_y']:.5f} cLap={v['crop_lap']:.3f} seam128={v['seam128']:.3f}", flush=True)
+        print(f"  {k:28s}: PSNR={v['psnr_y']:.2f}dB lap={v['lap_ratio']:.4f} seam128={v['seam128']:.4f}", flush=True)
 
     # 2. Per-layer 24-block LOO scan (whole / attn / ffn / glob_attn / shrink_ffn 6144 & 4096)
     per_layer = []
@@ -461,8 +491,8 @@ def main() -> None:
     dev4_latents = []
     for cid in DEV4_IDS[:2]:
         z, rf = load_clip_latent("dev4", cid)
-        ref_u8 = np.load(ref_dir / f"{cid}.npy")
-        dev4_latents.append((cid, z.cuda(), rf, ref_u8))
+        ref_u8_g = torch.from_numpy(np.load(ref_dir / f"{cid}.npy")).cuda()
+        dev4_latents.append((cid, z.cuda(), rf, ref_u8_g))
     sens = run_24layer_sensitivity(vae, dev4_latents)
 
     out = {

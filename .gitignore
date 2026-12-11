@@ -9,3 +9,5 @@ __pycache__/
 .ruff_cache/
 scratch/
 *.DS_Store
+visuals/dev12_*_inspect/
+

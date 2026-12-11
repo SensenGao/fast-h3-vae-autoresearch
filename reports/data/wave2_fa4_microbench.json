@@ -1,0 +1,15 @@
+{
+  "heads": 32,
+  "dh": 64,
+  "nw": 480,
+  "varlen_bf16_default": 7.7960638999938965,
+  "varlen_fp8_default": 7.8787522315979,
+  "varlen_bf16_nosched": 7.773824214935303,
+  "varlen_fp8_nosched": 7.857471942901611,
+  "varlen_fp8_tile128x128": 7.859424114227295,
+  "varlen_fp8_tile256x128": "ERR: \n\u001b[91m\u001b[1merror:\u001b[0m expects the M-mode to be 64 or 128, but got 256\n  \u001b[94m= note:\u001b[0m er",
+  "varlen_fp8_pv_rs_true": 7.974847793579102,
+  "varlen_fp8_pv_rs_false": 7.864223957061768,
+  "batched4d_bf16": 7.196671962738037,
+  "batched4d_fp8": 6.26416015625
+}

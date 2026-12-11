@@ -1,0 +1,51 @@
+{
+  "gpu": "NVIDIA GB200",
+  "clip": "real_dev01",
+  "baseline": "official_fast_h3_vae_v2",
+  "cycles": 3,
+  "passes_per_method": 6,
+  "pairs": {
+    "w3_s1_pure_zeroskip_b23fp8": {
+      "baseline_med_s": 1.6106,
+      "candidate_med_s": 0.7046,
+      "speedup": 2.2858,
+      "baseline_drift_pct": 0.45,
+      "candidate_drift_pct": 0.47
+    },
+    "w3c_s_outer5_2k_clean": {
+      "baseline_med_s": 1.6122,
+      "candidate_med_s": 0.6504,
+      "speedup": 2.4788,
+      "baseline_drift_pct": 0.91,
+      "candidate_drift_pct": 0.86
+    },
+    "w3c_a_all6k_o5_2k_wo": {
+      "baseline_med_s": 1.6119,
+      "candidate_med_s": 0.5928,
+      "speedup": 2.7191,
+      "baseline_drift_pct": 0.19,
+      "candidate_drift_pct": 0.6
+    },
+    "w3c_a_adapt_6k4k2k_wo": {
+      "baseline_med_s": 1.6105,
+      "candidate_med_s": 0.5501,
+      "speedup": 2.9276,
+      "baseline_drift_pct": 0.92,
+      "candidate_drift_pct": 1.57
+    },
+    "w3_a2_cascade_all4k_o5_2k": {
+      "baseline_med_s": 1.613,
+      "candidate_med_s": 0.5198,
+      "speedup": 3.1031,
+      "baseline_drift_pct": 0.31,
+      "candidate_drift_pct": 0.63
+    },
+    "w3c_b_all4k_o5_2k_skip2a": {
+      "baseline_med_s": 1.6145,
+      "candidate_med_s": 0.5013,
+      "speedup": 3.2206,
+      "baseline_drift_pct": 0.51,
+      "candidate_drift_pct": 1.32
+    }
+  }
+}

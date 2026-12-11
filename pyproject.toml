@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-h3-vae-autoresearch"
+version = "0.1.0"
+description = "Neon 100x AutoResearch Loop for Strictly Training-Free Fast-H3 VAE v2 Decoding Acceleration (1x NVIDIA GB200, 2560x1440@24fps)"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
